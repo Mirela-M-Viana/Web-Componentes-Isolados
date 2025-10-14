@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login e Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Container principal da página -->
+    <div class="container">
+
+        <!-- Área dos botões de navegação entre os formulários -->
+        <div class="botaoForm">
+            <div class="btnCor"></div> <!-- Elemento visual para indicar o botão ativo -->
+            
+            <!-- Botão para mostrar o formulário de login -->
+            <button id="btnSignIn">Sign in</button>
+
+            <!-- Botão para mostrar o formulário de cadastro -->
+            <button id="btnSignUp">Sign Up</button>
+        </div>
+
+        <!-- Formulário de login -->
+        <form id="signIn">
+            <!-- Campo de entrada para o e-mail -->
+            <input type="text" placeholder="E-mail" required />
+            <i class="fa-solid fa-envelope iEmail"></i> <!-- Ícone de e-mail -->
+
+            <!-- Campo de entrada para a senha -->
+            <input type="password" placeholder="Senha" required />
+            <i class="fa-solid fa-lock iPass"></i> <!-- Ícone de cadeado/senha -->
+
+            <!-- Opção de lembrar a senha -->
+            <div class="divCheck">
+                <input type="checkbox" />
+                <span>Lembrar senha</span>
+            </div>
+
+            <!-- Botão para enviar o formulário de login -->
+            <button type="submit">Sign In</button>
+        </form>
+
+        <!-- Formulário de cadastro -->
+        <form id="signUp">
+            <!-- Campo de entrada para o e-mail -->
+            <input type="text" placeholder="E-mail" required />
+            <i class="fa-solid fa-envelope iEmail"></i> <!-- Ícone de e-mail -->
+
+            <!-- Campo de entrada para a senha -->
+            <input type="password" placeholder="Senha" id="senha" required />
+            <i class="fa-solid fa-lock iPass"></i> <!-- Ícone de cadeado -->
+
+            <!-- Campo para confirmar a senha -->
+            <input type="password" placeholder="Confirme Sua Senha" id="confirmar" required />
+            <i class="fa-solid fa-lock iPass2"></i> <!-- Ícone de cadeado -->
+
+            <p id="msg"></p>
+
+
+            <!-- Botão para enviar o formulário de cadastro -->
+            <button type="submit">Sign Up</button>
+        </form>
+
+    </div> <!-- Fim do .container -->
+
+    <!-- Importa o arquivo JavaScript com as funcionalidades da página -->
+    <script src="index.js"></script>
+</body>
+</html>
