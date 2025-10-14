@@ -1,0 +1,140 @@
+/* Importa a fonte 'Merriweather' do Google Fonts com variações de peso e estilo */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+/* Estiliza todos os elementos da página */
+*{
+    margin: 0; /* Remove a margem padrão dos elementos */
+    padding: 0; /* Remove o espaçamento interno padrão */
+    box-sizing: border-box; /* Inclui o padding e a borda dentro da largura e altura definidas */
+    font-family: 'Merriweather', sans-serif; /* Define a fonte padrão como Merriweather */
+}
+
+/* Estiliza o corpo da página */
+body{
+    width: 100%; 
+    height: 100vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+/* Estiliza o container principal */
+.container{
+    background-color: whitesmoke;
+    padding: 6px; /* Espaçamento interno*/
+    width: 350px; /* Largura fixa do container */
+    height: 450px; /* Altura fixa do container */
+    display: flex; /* Ativa o modelo de layout*/
+    align-items: center; /* Centraliza horizontalmente o conteúdo */
+    flex-direction: column; /* Organiza os elementos filhos em coluna (de cima para baixo) */
+    position: relative; /* Permite posicionar elementos filhos de forma absoluta dentro dele */
+    overflow: hidden; /* Oculta qualquer conteúdo que ultrapasse os limites do container */
+    border-radius: 10px; /* Arredonda os cantos com 10px de raio */
+    box-shadow: 0 0 20px darkgray; /* Aplica uma sombra ao redor do container */
+}
+
+/* Estiliza os formulários */
+form{
+    position: absolute; /* Posiciona os formulários sobrepostos */
+    margin-top: 80px; /* Espaço superior para afastar do topo do container */
+    transition: .5s; /* Animação suave ao mover o formulário */
+    width: 300px; /* Largura do formulário */
+    height: 400px; /* Altura do formulário */
+}
+
+/* Container dos botões de formulário */
+.botaoForm{
+    margin-top: 40px;
+    position: relative; /* Necessário para posicionar btnCor dentro */
+    border-radius: 30px;
+    box-shadow: 0 0 7px rgb(36, 90, 236); /* Sombra azul ao redor */
+}
+
+/* Botões dentro do container .botaoForm */
+.botaoForm button{
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    position: relative;
+    padding: 10px 29px; 
+}
+
+/* Indicador de cor que se move entre os botões */
+.btnCor{
+    position: absolute;
+    width: 105px;
+    height: 100%;
+    background: linear-gradient(to right, #566ae9, #9a3bda); /* Degradê de cores */
+    border-radius: 30px;
+    transition: .3s; 
+}
+
+/* Estiliza os campos de entrada */
+input[type="text"], input[type="password"]{
+    border: none;
+    margin-top: 40px;
+    border-radius: 60px;
+    padding: 8px 0 8px 35px; 
+    outline: none;
+    width: 100%;
+}
+
+/* Estiliza o botão de envio */
+button[type="submit"]{
+    background: #0f59c8;
+    color: white;
+    border-radius: 30px;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 8px 0 8px 15px;
+    font-size: 15px; /* Tamanho da fonte do botão */
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+/* Estiliza a div do checkbox e texto */
+.divCheck{
+    margin: 10px 0 0 5px;
+    width: 80%; 
+    font-size: 13px; 
+}
+
+/* Formulário de login visível inicialmente */
+#signIn{
+    left: 25px; /* Posiciona o formulário de login dentro da tela */
+}
+
+/* Formulário de cadastro oculto inicialmente à direita */
+#signUp{
+    left: 450px; /* Posiciona o formulário de cadastro fora da tela inicialmente */
+}
+
+/* Estiliza todos os ícones */
+i{
+    position: absolute;
+    left: 0;
+    padding: 10px 10px; 
+}
+
+/* Ícone do campo de e-mail e senha*/
+.iEmail{
+    top: 40px; /* Move o elemento 40px para baixo (margem para cima) */
+}
+
+.iPass{
+    top: 114px; 
+}
+
+.iPass2{
+    top: 190px; 
+}
+
+/* Estiliza a mensagem de confirmação de senha */
+#msg {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold; /*deixa em negrito*/
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
