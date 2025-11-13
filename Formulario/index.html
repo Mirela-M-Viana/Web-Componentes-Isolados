@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form">
+    <h2>Formulário</h2>
+    <form action="#" method="post">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Nome" required>
+
+      <label for="cep">CEP:</label>
+      <input type="text" id="cep" name="cep" placeholder="CEP" required>
+
+      <label for="bairro">Bairro:</label>
+      <input type="text" id="bairro" name="bairro" placeholder="Bairro" required>
+
+      <label>Endereço e Número:</label>
+      <div class="endereco-container">
+        <input type="text" id="endereco" name="endereco" placeholder="Endereço" required>
+        <input type="text" id="numero" name="numero" placeholder="Nº" required>
+      </div>
+
+      <label for="complemento">Complemento:</label>
+      <input type="text" id="complemento" name="complemento" placeholder="Complemento">
+
+      <label for="telefone">Número para contato:</label>
+      <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>
