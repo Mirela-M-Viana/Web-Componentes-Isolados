@@ -1,0 +1,55 @@
+    /* Mexe com todos os elementos da página */
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    /* Mexe com o contêiner da barra de pesquisa */
+.search{
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    background-color: #00000006;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: #4b4b4b;
+}
+
+    /* Mexe com o campo onde o usuário digita o texto da busca */
+#searchInput{
+    padding: 8px;
+    border: none;
+    background-color: transparent;
+    width: 100%;
+    outline: none;
+
+}
+
+    /* Mexe com o ícone ou texto que fica junto do campo de busca */
+.search label{
+    height: 20px;
+}
+
+
+    /* Mexe com o contêiner que segura todos os cards */
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+    /* Mexe com cada card individual (as "caixinhas" exibidas na tela) */
+.card{
+    width: 300px;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px 20px;
+    box-shadow: 0 0 8px black;
+
+}
